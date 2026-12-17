@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+data/
+models/
+runs/
+frame_main/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.pkl
+*.npz
+*.npy
+*.log
+*.zip
